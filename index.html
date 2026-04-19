@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pousada Paz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- 
+    CHECKLIST requisitos do software: 
+
+    Para garantir que seu passo 2 está completo, verifique os itens abaixo:
+
+    Certifique-se de que a hierarquia dos elementos HTML está correta
+    Certifique-se ter inserido o título da página (tag Title)
+    Certifique-se ter definido o charset da página (meta tag charset UTF-8)
+    Certifique-se de que os links âncora do topo da página estão apontando para o local correto. São eles:
+        página principal
+        sessão sobre
+        sessão rotas
+    Certifique-se de que as imagens estão sendo exibidas na tela;
+    Certifique-se de que o iframe está sendo exibido na tela;
+    Certifique-se de que os links do rodapé estão abrindo as páginas corretas (Google Maps e booking.com).
+
+    -->
+    <header class="topo">
+        <div class="titulo">
+            <h1>Pousada <span> Paz</span></h1>
+        </div>
+        
+        <div class="links">
+            <nav>
+                <a href="#Sobre">Sobre</a>
+                <a href="#Rota">Rota</a>
+                <a href="quartos.html#quarto">Quartos</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="conteudo">
+        <div class="conteudo-sobreposto">
+
+            <h2>Pousada Paz</h2>
+    
+            
+            <p>A pousada feita para você relaxar!</p>
+        </div>
+    </div>
+    
+    <main class="container-principal">
+
+        <div class="conteudo-acomodacoes">
+            <h3> Seja bem vindo(a)!</h3>
+            <p>Relaxe em nossas acomodações e curta o melhor de Angra dos Reis, na pousada Paz.</p>
+            <p>Temos quartos, para solteiros e casais.</p>
+        </div>
+
+        <div class="acomodacoes-quartos">
+            <div class="quarto">
+                <a href="quartos.html#solteiro">
+                    <img src="assets/quarto-solteiro1.jpg" alt="Quarto solteiro">
+                </a>
+                
+                <h3>Quarto de solteiro</h3>
+            </div>
+            <div class="quarto">
+                <a href="quartos.html#casal">
+                    <img src="assets/quarto-casal1.jpg" alt="Quarto de casal">
+                </a>
+                <h3>Quarto de casal</h3>
+            </div>
+            <div class="quarto">
+                <a href="quartos.html#familia">
+                    <img src="assets/quarto-familia1.jpg" alt="Quarto família">
+                </a>
+                
+                <h3>Quarto família</h3>
+            </div>
+        </div>
+    </main>
+
+    <div class="rota" id="Rota">
+        <h4>Rota</h4>
+        <p>Veja como chegar até a pousada.</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3761438.8768745074!2d-47.61965299137148!3d-22.976723364752896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9bda2c2293fa63%3A0x539cb07246f0e38d!2sVia%20Parque%20Shopping!5e0!3m2!1spt-BR!2sbr!4v1776258144668!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="sobre" id="Sobre">
+        <div class="titulo-sobre">
+            <h3>Sobre a pousada</h3>
+            <p>Conheça mais sobre a pousada Paz e o que oferecemos para os nossos hóspedes.</p>
+        </div>
+
+        <div class="sub-container">
+
+            <div class="sub-container-conteudo">
+                <div class="content">
+                    <h3>A Pousada</h3>
+                    <p>A pousada Paz, dispõe de estacionamento privativo e quarto aconchegante.</p>
+                </div>
+                
+                <div class="img">
+                    <img src="assets/img1.jpg" alt="Quarto Exius">
+                </div>
+            </div>
+
+            <div class="sub-container-conteudo">
+
+                <div class="content">
+                    <h3>Alimentação</h3>
+                    <p>A pousada, serve café da manhã em estilo continental ou buffet. Nossos restaurantes funcionam 24 horas por dia.</p>
+                </div>
+                
+                <div class="img">
+                    <img src="assets/img3.jpg" alt="Quarto Exius" >
+                </div>
+            </div>
+
+        </div>
+
+        <div class="sub-container">
+
+            <div class="sub-container-conteudo">
+                <div class="content">
+                    <h3>Nossos quartos</h3>
+                    <p>Os quartos possuem, TV de tela plana, ar condicionado, Wi-fi à vontade, frigobar e etc.</p>
+                </div>
+                
+                <div class="img">
+                    <img src="assets/img2.jpg" alt="Quarto Exius" >
+                </div>
+            </div>
+
+            <div class="sub-container-conteudo">
+
+                <div class="content">
+                    <h3>Recepção</h3>
+                    <p>Nossa recepção está disponível 24 horas por dia.</p>
+                </div>
+               
+                <div class="img">
+                    <img src="assets/img5.jpg" alt="Quarto Exius" >
+                </div>
+            </div>
+            
+        </div>
+
+    </div>
+
+    <footer class="rodapé">
+        <div class="contatos">
+            <h3>Entre em contato conosco</h3>
+            <div class="endereco">
+                <img src="assets/icones/endereco.png" alt="Ícone endereço">
+                <p>Endereço Av.123, 222 - Rio de Janeiro</p>
+            </div>
+
+            <div class="telefone">
+                <img src="assets/icones/telefone.png" alt="Ícone telefone">
+                <p>Telefone (21) 1234-5678</p>
+            </div>
+
+            <div class="reserva">
+                <img src="assets/icones/telefone.png" alt="Ícone telefone">
+                <p>Faça sua reserva pelo <a href="https://www.booking.com/?aid=1916435&chal_t=1776348879574&force_referer=" target="_blank">Bookink.com </a></p>
+            </div>
+        </div>
+        
+        <div class="linha"></div>
+        <p class="rodape-copy">Copyright © 2026 Pousada Paz. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
